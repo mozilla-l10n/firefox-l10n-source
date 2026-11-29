@@ -5415,6 +5415,7 @@
     "extension-controlling-privacy-containers",
     "extension-controlling-websites-content-blocking-all-trackers",
     "extension-controlling-proxy-config",
+    "extension-controlling-doh",
     "extension-controlled-enable",
     "extension-controlled-enable-2",
     "extension-controlling-homepage",
