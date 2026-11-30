@@ -3063,6 +3063,12 @@
     "vpn-paused-alert-close-tabs-button",
     "vpn-paused-alert-continue-wo-vpn-button"
   ],
+  "browser/browser/jumpLists.ftl": [
+    "jump-list-task-new-tab",
+    "jump-list-task-new-window",
+    "jump-list-task-new-private-window",
+    "jump-list-frequent"
+  ],
   "browser/browser/linuxDesktopEntry.ftl": [
     "desktop-entry-name",
     "desktop-entry-comment-1",
@@ -7180,9 +7186,9 @@
     "toolbar-context-menu-bookmark-selected-tabs",
     "toolbar-context-menu-select-all-tabs",
     "toolbar-context-menu-reopen-closed-tabs",
-    "toolbar-context-turn-on-vertical-tabs",
-    "toolbar-context-turn-off-vertical-tabs",
-    "toolbar-context-customize-sidebar",
+    "toolbar-context-turn-on-vertical-tabs2",
+    "toolbar-context-turn-off-vertical-tabs2",
+    "toolbar-context-customize-sidebar2",
     "toolbar-context-menu-manage-extension",
     "toolbar-context-menu-remove-extension",
     "toolbar-context-menu-report-extension",
@@ -7624,15 +7630,6 @@
     "permission.serial.label",
     "permission.open-protocol-handler.label",
     "permission.register-protocol-handler.label"
-  ],
-  "browser/chrome/browser/taskbar.properties": [
-    "taskbar.tasks.newTab.label",
-    "taskbar.tasks.newTab.description",
-    "taskbar.tasks.newWindow.label",
-    "taskbar.tasks.newWindow.description",
-    "taskbar.tasks.newPrivateWindow.label",
-    "taskbar.tasks.newPrivateWindow.description",
-    "taskbar.frequent.label"
   ],
   "browser/chrome/browser/uiDensity.properties": [
     "uiDensity.menuitem-touch.acceltext"
