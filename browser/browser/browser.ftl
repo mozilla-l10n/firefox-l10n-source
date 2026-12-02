@@ -145,14 +145,6 @@ urlbar-result-menu-show-less-frequently3 = Show less frequently
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = Don’t show weather suggestions
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = Report inaccurate location
-urlbar-result-menu-show-less-frequently2 = Show less frequently
-urlbar-result-menu-dont-show-weather-suggestions2 = Don’t show weather suggestions
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -867,8 +859,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = Don’t show these suggestions
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = Don’t show market suggestions
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = Don’t show market suggestions
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = Don’t show these suggestions
 # This string is shown in the result menu.
@@ -1131,9 +1121,6 @@ urlbar-group-trending =
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = Don’t show trending searches
     .accesskey = n
-# The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = Don’t show trending searches
-    .accesskey = D
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = Don’t show trending searches
