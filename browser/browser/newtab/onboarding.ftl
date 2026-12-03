@@ -586,6 +586,28 @@ onboarding-minimal-tabs-tooltip =
 # Description for minimal tabs image
 onboarding-minimal-tabs-description =
     .aria-description = A browser window displaying tabs as small icons along the side of the screen, in a minimized sidebar.
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI is always your choice
+onboarding-refresh-ai-killswitch-use-label = Use { -brand-short-name } AI features
+onboarding-refresh-ai-killswitch-use-body = Built-in translations, help organizing tabs, and more.
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = Built-in translations, help organizing tabs, and more.
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = Built-in translations, help organizing tabs, and more.
+onboarding-refresh-ai-killswitch-block-label = Block { -brand-short-name } AI features
+onboarding-refresh-ai-killswitch-block-body = Hides AI features and pop-ups promoting them.
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = Hides AI features and pop-ups promoting them.
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = Hides AI features and pop-ups promoting them.
+onboarding-refresh-ai-killswitch-block-notice = AI controls don’t affect Google search results or AI features on sites you visit.
+onboarding-refresh-ai-killswitch-block-notice-link = Get more details
+onboarding-refresh-primary-button-save-start = Save and start browsing
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = Choose a model to power AI in your sidebar
+onboarding-refresh-dont-use-model-choice = Don’t use AI in { -brand-short-name } sidebar
 
 ## Smart window switcher callout
 
@@ -662,7 +684,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = Get built-in protection on your phone
 hnt-card-mobile-body = Download { -brand-product-name } for mobile for extra privacy on the go.
 hnt-card-mobile-primary-button2 = Get { -brand-product-name } for mobile
-hnt-card-mobile-primary-button = Get { -brand-product-name } for mobile.
 hnt-card-wallpaper-header = Pick a fresh wallpaper
 hnt-card-wallpaper-body = Make this screen feel like home with a background you love.
 hnt-card-wallpaper-primary-button = Start customizing

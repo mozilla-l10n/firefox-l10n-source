@@ -118,7 +118,7 @@ restart-later = Restart Later
 ##   $name (string) - Name of the extension
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> controls this setting.
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -142,6 +142,30 @@ extension-controlled-enable-2 = To re-enable this extension visit <a data-l10n-n
 # This string is shown to notify the user that their home page or new tab preferences
 # are being controlled by an extension.
 extension-controlling-homepage = { $name } controls some of your homepage settings.
+
+## Extension Control Messages
+##
+## These strings are used to inform the user
+## about changes made by extensions to browser settings.
+##
+## Variables:
+##   $name (string) - Name of the extension
+
+# This string is shown to notify the user that the password manager setting
+# is being controlled by an extension.
+extension-controlling-password-saving-noicon = <strong>{ $name }</strong> controls this setting.
+# This string is shown to notify the user that Container Tabs
+# are being enabled by an extension.
+extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> requires Container Tabs.
+# This string is shown to notify the user that their content blocking "All Detected Trackers"
+# preferences are being controlled by an extension.
+extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> controls this setting.
+# This string is shown to notify the user that their proxy configuration preferences
+# are being controlled by an extension.
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> controls how { -brand-short-name } connects to the internet.
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> controls your DNS over HTTPS settings.
 
 ## Preferences UI Search Results
 
@@ -274,6 +298,31 @@ containers-disable-alert-ok-button =
 ##
 
 containers-disable-alert-cancel-button = Keep enabled
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = Delete { $name } container?
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } will close the tab open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there.
+       *[other] { -brand-short-name } will close the { $tabCount } tabs open in this container and clear its cookies and site data. You’ll be signed out of sites you were using there.
+    }
+containers-delete-alert-msg = { -brand-short-name } will clear the cookies and site data of this container. You’ll be signed out of sites you were using there.
+containers-delete-alert-ok-button = Delete
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = Browsing history from this container will be kept outside of containers unless you choose to delete it.
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox =
+    { $pageCount ->
+        [one] Also delete browsing history from this container ({ $pageCount } page)
+       *[other] Also delete browsing history from this container ({ $pageCount } pages)
+    }
 containers-remove-alert-title = Remove This Container?
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -1565,28 +1614,6 @@ payment-moz-box-item-with-security-code-3 =
 payment-moz-box-item-security-code-only-3 =
     .label = { $cardNumber }
     .description = { $securityCode } saved
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself: "•••" stands for the hidden code, so keep it as is rather than
-# translating it into words.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-with-security-code-2 =
-    .label = { $cardNumber }
-    .description = { $expDate } | { $securityCode } •••
-# Used in place of payment-moz-box-item-with-security-code-2 for a card that has
-# a saved security code but no expiry date to show alongside it. "•••" stands for
-# the hidden code.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $securityCode (string) - The name of the card's security code, which depends
-#     on the card network (for example: CVV)
-payment-moz-box-item-security-code-only-2 =
-    .label = { $cardNumber }
-    .description = { $securityCode } •••
 addresses-group =
     .label = Addresses and more
 payments-group =
