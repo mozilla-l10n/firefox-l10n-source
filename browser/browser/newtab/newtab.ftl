@@ -1144,14 +1144,6 @@ newtab-wallpaper-firefox-seasonal-new-year-dark = Kit blowing a party horn as fi
 newtab-wallpaper-firefox-seasonal-winter-light = Kit in a knit hat, looking at a fox-shaped snowman in the snow during the day
 newtab-wallpaper-firefox-seasonal-winter-dark = Kit in a knit hat, looking at a fox-shaped snowman in the snow at night
 
-## Seasonal Firefox wallpaper descriptions used for screen readers.
-## Each description is shared by the light and dark version of the wallpaper.
-## “Kit” is the name of the Firefox mascot and should not be translated.
-
-newtab-wallpaper-firefox-seasonal-summer = Kit floating on an inner tube in a pool, wearing sunglasses
-newtab-wallpaper-firefox-seasonal-new-year = Kit blowing a party horn as fireworks light up over a city skyline
-newtab-wallpaper-firefox-seasonal-winter = Kit in a knit hat, looking at a fox-shaped snowman in the snow
-
 ## Firefox
 
 newtab-wallpaper-category-title-firefox = { -brand-product-name }
