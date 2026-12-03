@@ -41,12 +41,6 @@ changes-context-menu-copy-rule2 =
 changes-context-menu-copy-declaration2 =
     .label = Copy Declaration
     .accesskey = D
-# Copies the complete contents of the CSS rule.
-changes-context-menu-copy-rule =
-    .label = Copy Rule
-# Copies the single CSS declaration that was right-clicked.
-changes-context-menu-copy-declaration =
-    .label = Copy Declaration
 changes-context-menu-select-all =
     .label = Select All
     .accesskey = A
