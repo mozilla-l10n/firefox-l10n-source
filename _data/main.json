@@ -353,7 +353,7 @@
     "about-unloads-page-title",
     "about-unloads-intro",
     "about-unloads-learn-more",
-    "about-unloads-last-updated",
+    "about-unloads-last-updated2",
     "about-unloads-button-unload",
     "about-unloads-no-unloadable-tab",
     "about-unloads-column-priority",
@@ -363,9 +363,9 @@
     "about-unloads-column-sortweight",
     "about-unloads-column-memory",
     "about-unloads-column-processes",
-    "about-unloads-last-accessed",
-    "about-unloads-memory-in-mb",
-    "about-unloads-memory-in-mb-tooltip"
+    "about-unloads-last-accessed2",
+    "about-unloads-memory-in-mb2",
+    "about-unloads-memory-in-mb-tooltip2"
   ],
   "browser/browser/accounts.ftl": [
     "account-finish-account-setup",
@@ -9356,16 +9356,16 @@
     "perftools-description-local-build",
     "perftools-pick-local-build-directory",
     "perftools-range-interval-label",
-    "perftools-range-interval-milliseconds",
-    "perftools-memory-unit-b",
-    "perftools-memory-unit-kib",
-    "perftools-memory-unit-mib",
-    "perftools-memory-unit-gib",
-    "perftools-memory-unit-tib",
-    "perftools-memory-unit-pib",
-    "perftools-memory-unit-eib",
-    "perftools-memory-unit-zib",
-    "perftools-memory-unit-yib",
+    "perftools-range-interval-milliseconds2",
+    "perftools-memory-unit-b2",
+    "perftools-memory-unit-kib2",
+    "perftools-memory-unit-mib2",
+    "perftools-memory-unit-gib2",
+    "perftools-memory-unit-tib2",
+    "perftools-memory-unit-pib2",
+    "perftools-memory-unit-eib2",
+    "perftools-memory-unit-zib2",
+    "perftools-memory-unit-yib2",
     "perftools-range-entries-label",
     "perftools-custom-threads-label",
     "perftools-devtools-interval-label",
@@ -11746,12 +11746,6 @@
     "summaryOnValue",
     "summaryOffValue"
   ],
-  "toolkit/chrome/global/wizard.properties": [
-    "default-first-title",
-    "default-last-title",
-    "default-first-title-mac",
-    "default-last-title-mac"
-  ],
   "toolkit/chrome/mozapps/downloads/downloads.properties": [
     "downloadsFolder"
   ],
@@ -13811,7 +13805,8 @@
     "alert-close",
     "alert-settings-title",
     "notification-default-dismiss",
-    "notification-settings-with-brand"
+    "notification-settings-with-brand",
+    "notification-disable-when-closed"
   ],
   "toolkit/toolkit/global/antiTracking.ftl": [
     "btp-warning-tracker-classified",
@@ -14395,7 +14390,11 @@
     "wizard-win-button-finish",
     "wizard-macos-button-cancel",
     "wizard-linux-button-cancel",
-    "wizard-win-button-cancel"
+    "wizard-win-button-cancel",
+    "wizard-default-first-title",
+    "wizard-default-last-title",
+    "wizard-macos-default-first-title",
+    "wizard-macos-default-last-title"
   ],
   "toolkit/toolkit/intl/languageNames.ftl": [
     "language-name-aa",
