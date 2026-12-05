@@ -7372,6 +7372,8 @@
     "main-context-menu-translate-selection-to-language",
     "main-context-menu-translate-link-text",
     "main-context-menu-translate-link-text-to-language",
+    "main-context-menu-translate-page",
+    "main-context-menu-translate-page-to-language",
     "select-translations-panel-header",
     "select-translations-panel-from-label",
     "select-translations-panel-to-label",
