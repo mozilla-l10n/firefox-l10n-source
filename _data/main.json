@@ -10520,6 +10520,8 @@
     "ImportMapImportsEntryIgnored",
     "ImportMapSpecifierMapEntryIgnored",
     "SpeculationRulesExternalNotSupported",
+    "SpeculationRulesPrefetchBodyTooLarge",
+    "SpeculationRulesPrefetchDocumentBytesExceeded",
     "InvalidKeyframePropertyValue",
     "ReadableStreamReadingFailed",
     "RegisterProtocolHandlerPrivateBrowsingWarning",
