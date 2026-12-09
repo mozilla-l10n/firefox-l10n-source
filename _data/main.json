@@ -8088,7 +8088,11 @@
     "boxmodel-properties-hide-label",
     "boxmodel-properties-show-label",
     "boxmodel-offset-parent",
-    "boxmodel-offset-parent-title"
+    "boxmodel-offset-parent-title",
+    "boxmodel-dimensions",
+    "boxmodel-size-label",
+    "boxmodel-info-label",
+    "boxmodel-editable-label"
   ],
   "devtools/client/changes.ftl": [
     "changes-no-changes",
@@ -8520,10 +8524,6 @@
     "font-inspector-font-license-info-url",
     "font-inspector-show-full-text"
   ],
-  "devtools/client/har.properties": [
-    "har.responseBodyNotIncluded",
-    "har.requestBodyNotIncluded"
-  ],
   "devtools/client/inspector.ftl": [
     "colorpicker-tooltip-spectrum-dragger-title",
     "colorpicker-tooltip-eyedropper-title",
@@ -8874,7 +8874,9 @@
     "network-request-list-open-in-debugger",
     "network-request-list-open-in-style-editor",
     "network-request-list-start-performance-analysis",
-    "network-request-list-use-as-fetch-in-console"
+    "network-request-list-use-as-fetch-in-console",
+    "network-har-request-bodies-not-included",
+    "network-har-response-bodies-not-included"
   ],
   "devtools/client/netmonitor.properties": [
     "netmonitor.security.state.secure-custom-root",
@@ -9241,11 +9243,11 @@
     "netmonitor.override.disabled",
     "netmonitor.override.enabled"
   ],
-  "devtools/client/network-throttling.properties": [
-    "responsive.noThrottling",
-    "responsive.offline",
-    "throttling.profile.description",
-    "throttling.profile.label"
+  "devtools/client/network-throttling.ftl": [
+    "network-throttling-no-throttling",
+    "network-throttling-offline",
+    "network-throttling-profile-label",
+    "network-throttling-profile-description"
   ],
   "devtools/client/perftools.ftl": [
     "perftools-intro-title",
@@ -9379,12 +9381,6 @@
     "responsive.deviceSettings",
     "responsive.deviceNameAlreadyInUse",
     "responsive.deviceFormUpdate"
-  ],
-  "devtools/client/shared.properties": [
-    "dimensions",
-    "boxModelSize.accessibleLabel",
-    "boxModelInfo.accessibleLabel",
-    "boxModelEditable.accessibleLabel"
   ],
   "devtools/client/sourceeditor.properties": [
     "findCmd.promptMessage",
@@ -9906,9 +9902,6 @@
     "serverReceiveOOBTitle",
     "serverReceiveOOBBody"
   ],
-  "devtools/shared/eyedropper.properties": [
-    "colorValue.copied"
-  ],
   "devtools/shared/highlighters.ftl": [
     "grid-row-column-positions",
     "gridtype-container",
@@ -9922,7 +9915,8 @@
     "remote-node-picker-notice-action-touch",
     "remote-node-picker-notice-hide-button",
     "simple-highlighters-message",
-    "simple-highlighters-settings-button"
+    "simple-highlighters-settings-button",
+    "eyedropper-color-copied"
   ],
   "devtools/shared/screenshot.properties": [
     "screenshotDesc",
