@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = delete stored payment method in
 autofill-delete-payment-method-os-prompt-windows = { -brand-short-name } is trying to delete stored payment method information. Confirm access to this Windows account below.
 autofill-delete-payment-method-os-prompt-other = { -brand-short-name } is trying to delete stored payment method information.
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = Form autofill options
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = Form autofill options
 # The link leads users to Form Autofill browser preferences.
