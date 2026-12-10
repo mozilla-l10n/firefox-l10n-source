@@ -784,7 +784,6 @@
     "action-log-searched-settings",
     "action-log-completed-steps",
     "action-log-picked-model",
-    "action-log-deciding-model",
     "smartwindow-search-loader-text",
     "smartwindow-assistant-citations-more-label"
   ],
