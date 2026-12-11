@@ -121,7 +121,9 @@ translations-panel-restore-button =
 # selecting a language will translate the page again.
 translations-panel-revisit-to-label = Translate to
 
-## Firefox Translations language management in about:preferences.
+## The translation panel appears from the url bar, and this view is the "restore" view
+## that lets a user restore a page to the original language, or translate into another
+## language.
 
 translations-manage-header = Translations
 translations-manage-settings-button =
