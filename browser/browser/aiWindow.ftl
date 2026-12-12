@@ -419,8 +419,7 @@ smartwindow-onboarding-save =
     .label = Save and go
 
 ## Smart Form Fill
-## Generates values for form fields from one or more sources, which are tabs
-## selected by the user.
+## Generates values for form fields from tabs and saved addresses.
 
 # Accessible name for the Smart Form Fill autocomplete row, read by screen
 # readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
@@ -432,6 +431,13 @@ ai-smart-form-fill-autocomplete-open-tabs = Open pages related to this form to g
 ai-smart-form-fill-close-review-button =
     .label = Close
 # Variables:
+#   $count (number) - The number of selected sources, including tabs and saved addresses
+ai-smart-form-fill-autocomplete-source-count =
+    { $count ->
+        [one] { $count } source
+       *[other] { $count } sources
+    }
+# Variables:
 #   $tabs (number) - The number of tabs used as a source for autofill
 ai-smart-form-fill-autocomplete-tabs-count =
     { $tabs ->
@@ -442,12 +448,17 @@ ai-smart-form-fill-autocomplete-tabs-count =
 ai-smart-form-fill-edit-sources-button = Edit sources
 # Title of the dialog for choosing sources.
 ai-smart-form-fill-edit-sources-title = Edit sources
+ai-smart-form-fill-saved-addresses-heading = Saved addresses
 ai-smart-form-fill-suggested-tabs-heading = Suggested tabs
 ai-smart-form-fill-other-tabs-heading = Other tabs
 # Variables:
 #   $tabTitle (string) - Title of the tab controlled by the toggle
 ai-smart-form-fill-tab-select-toggle =
     .aria-label = Toggle tab selection for “{ $tabTitle }”
+# Variables:
+#   $address (string) - Name and street of the saved address
+ai-smart-form-fill-address-select-toggle =
+    .aria-label = Toggle saved address selection for “{ $address }”
 ai-smart-form-fill-cancel-tab-select-button =
     .label = Cancel
 ai-smart-form-fill-accept-tab-select-button =
