@@ -844,9 +844,9 @@ smartwindow-tasks-history-error-connection-blocked = { -smart-window-brand-name 
 smartwindow-tasks-history-error-request-blocked = { -smart-window-brand-name } blocked this request for security reasons. This task will try again at its next scheduled time.
 smartwindow-tasks-history-error-request = { -smart-window-brand-name } couldn’t process this request. This task will try again at its next scheduled time.
 smartwindow-tasks-history-error-service-budget = { -smart-window-brand-name } has reached its usage limit. This task will try again at its next scheduled time.
-# The service rejected the user's Firefox account sign-in. This is not about a
+# The service rejected the user's Mozilla account sign-in. This is not about a
 # sign-in prompt on the page being watched.
-smartwindow-tasks-history-error-auth = { -smart-window-brand-name } needs you to sign in to your { -vendor-short-name } account, so nothing was compared. Once you sign in, the next check should work.
+smartwindow-tasks-history-error-auth = { -smart-window-brand-name } needs you to sign in to your { -mozilla-account-brand-name(capitalization: "sentence") }, so nothing was compared. Once you sign in, the next check should work.
 smartwindow-tasks-history-error-content-extraction = This page couldn’t be read — it may have moved or been deleted. Check the address saved on this task.
 smartwindow-tasks-history-error-canceled = You stopped this check before it finished, so nothing was compared.
 smartwindow-tasks-history-error-interrupted = { -brand-short-name } closed while this check was running, so nothing was compared. This task will try again at its next scheduled time.

@@ -3225,6 +3225,7 @@
     "menu-file-close-tab",
     "menu-file-close",
     "menu-file-close-window",
+    "menu-file-close-all-windows",
     "menu-file-save-page",
     "menu-file-email-link",
     "menu-file-share-url",
@@ -13509,7 +13510,8 @@
     "-firefox-home-brand-name",
     "-firefoxview-brand-name",
     "-firefoxlabs-brand-name",
-    "-smart-window-brand-name"
+    "-smart-window-brand-name",
+    "-mozilla-account-brand-name"
   ],
   "toolkit/toolkit/contentanalysis/contentanalysis.ftl": [
     "contentanalysis-alert-title",
