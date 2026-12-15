@@ -177,3 +177,11 @@ l10n = "{l}toolkit/toolkit/global/processTypes.ftl"
 [[paths]]
 reference = "toolkit/toolkit/global/resetProfile.ftl"
 l10n = "{l}toolkit/toolkit/global/resetProfile.ftl"
+
+[[paths]]
+reference = "toolkit/toolkit/global/mozButton.ftl"
+l10n = "{l}toolkit/toolkit/global/mozButton.ftl"
+
+[[paths]]
+reference = "toolkit/toolkit/global/mozSupportLink.ftl"
+l10n = "{l}toolkit/toolkit/global/mozSupportLink.ftl"
