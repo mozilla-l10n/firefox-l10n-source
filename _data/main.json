@@ -7885,10 +7885,10 @@
     "langpack-creator",
     "langpack-contributors"
   ],
-  "browser/updater/updater.ini": [
-    "Strings.TitleText",
-    "Strings.InfoText",
-    "Strings.MozillaMaintenanceDescription"
+  "browser/updater/updater.ftl": [
+    "updater-window-title",
+    "updater-installing-message",
+    "updater-maintenance-service-description"
   ],
   "devtools/client/aboutdebugging.ftl": [
     "about-debugging-sidebar",
