@@ -5,21 +5,21 @@
 appmenu-update-available2 =
     .label = Update available
     .buttonlabel = Download
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .secondarybuttonlabel = Dismiss
     .secondarybuttonaccesskey = m
 appmenu-update-available-message2 = Download the latest version of { -brand-shorter-name }.
 appmenu-update-manual2 =
     .label = Update available
     .buttonlabel = Download
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .secondarybuttonlabel = Dismiss
     .secondarybuttonaccesskey = m
 appmenu-update-manual-message2 = { -brand-shorter-name } couldn’t update automatically. Download the new version — you won’t lose saved information or customizations.
 appmenu-update-unsupported2 =
     .label = Unable to update
     .buttonlabel = Learn more
-    .buttonaccesskey = L
+    .buttonaccesskey = r
     .secondarybuttonlabel = Dismiss
     .secondarybuttonaccesskey = m
 appmenu-update-unsupported-message2 = Your operating system isn’t compatible with the latest version of { -brand-shorter-name }.
@@ -64,7 +64,7 @@ appmenu-tab-hide-controlled =
     .buttonlabel = Keep Tabs Hidden
     .buttonaccesskey = K
     .secondarybuttonlabel = Disable Extension
-    .secondarybuttonaccesskey = D
+    .secondarybuttonaccesskey = x
 
 ## Descriptions of the doorhangers shown when an extension changes a setting.
 ## The <img data-l10n-name="addon-icon"/> element is the icon of the extension.
