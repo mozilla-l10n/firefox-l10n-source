@@ -10483,27 +10483,6 @@
     "TooLargeDashedRadius",
     "TooLargeDottedRadius"
   ],
-  "dom/chrome/layout/layout_errors.properties": [
-    "ImageMapRectBoundsError",
-    "ImageMapCircleWrongNumberOfCoords",
-    "ImageMapCircleNegativeRadius",
-    "ImageMapPolyWrongNumberOfCoords",
-    "ImageMapPolyOddNumberOfCoords",
-    "ScrollLinkedEffectFound3",
-    "CompositorAnimationWarningContentTooLargeArea",
-    "CompositorAnimationWarningContentTooLarge2",
-    "CompositorAnimationWarningNonScalingStroke",
-    "CompositorAnimationWarningTransformSVG",
-    "CompositorAnimationWarningTransformFrameInactive",
-    "CompositorAnimationWarningTransformIsBlockedByImportantRules",
-    "CompositorAnimationWarningOpacityFrameInactive",
-    "CompositorAnimationWarningHasRenderingObserver",
-    "CompositorAnimationWarningHasCurrentColor",
-    "CompositorAnimationWarningMaybeAnchorOrAncestorOf",
-    "PrincipalWritingModePropagationWarning",
-    "ScrollAnchoringDisabledInContainer",
-    "ForcedLayoutStart"
-  ],
   "dom/chrome/layout/printing.properties": [
     "pagenumber",
     "pageofpages",
@@ -11125,6 +11104,27 @@
     "html-parser-error-end-with-unclosed-elements",
     "html-parser-error-list-unclosed-start-tags"
   ],
+  "dom/dom/layout.ftl": [
+    "layout-image-map-rect-bounds-error",
+    "layout-image-map-circle-wrong-number-of-coords",
+    "layout-image-map-circle-negative-radius",
+    "layout-image-map-poly-wrong-number-of-coords",
+    "layout-image-map-poly-odd-number-of-coords",
+    "layout-scroll-linked-effect-found",
+    "layout-principal-writing-mode-propagation-warning",
+    "layout-scroll-anchoring-disabled-in-container",
+    "layout-forced-layout-start",
+    "layout-compositor-animation-warning-content-too-large-area",
+    "layout-compositor-animation-warning-content-too-large",
+    "layout-compositor-animation-warning-non-scaling-stroke",
+    "layout-compositor-animation-warning-transform-svg",
+    "layout-compositor-animation-warning-transform-frame-inactive",
+    "layout-compositor-animation-warning-transform-blocked-by-important-rules",
+    "layout-compositor-animation-warning-opacity-frame-inactive",
+    "layout-compositor-animation-warning-has-rendering-observer",
+    "layout-compositor-animation-warning-has-current-color",
+    "layout-compositor-animation-warning-maybe-anchor-or-ancestor-of"
+  ],
   "dom/dom/manifest.ftl": [
     "dom-manifest-id-is-invalid",
     "dom-manifest-id-not-same-origin",
@@ -11689,16 +11689,6 @@
     "check_error-move_failed",
     "check_error-update_url_not_available",
     "check_error-connection_aborted"
-  ],
-  "toolkit/chrome/passwordmgr/passwordmgr.properties": [
-    "loginsDescriptionAll2",
-    "useASecurelyGeneratedPassword",
-    "generatedPasswordWillBeSaved",
-    "loginHostAge",
-    "noUsername",
-    "displaySameOrigin",
-    "autocompleteEditLogin",
-    "managePasswords.label"
   ],
   "toolkit/chrome/places/places.properties": [
     "BookmarksMenuFolderTitle",
@@ -14755,6 +14745,11 @@
     "autocomplete-import-logins-chromium-edge",
     "autocomplete-import-learn-more",
     "autocomplete-insecure-login-warning",
+    "autocomplete-use-generated-password",
+    "autocomplete-generated-password-will-be-saved",
+    "autocomplete-login-from-this-website",
+    "autocomplete-edit-login",
+    "autocomplete-manage-passwords",
     "autocomplete-more-options",
     "autocomplete-more-options-for-entry",
     "autocomplete-edit-password",
@@ -15438,7 +15433,8 @@
     "primary-password-prompt-message",
     "password-manager-no-username-placeholder",
     "password-manager-confirm-password-change",
-    "password-manager-select-username"
+    "password-manager-select-username",
+    "password-manager-login-with-date"
   ],
   "toolkit/toolkit/payments/payments.ftl": [
     "credit-card-expiration",
