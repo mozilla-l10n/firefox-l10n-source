@@ -107,15 +107,7 @@ should-restart-ok = Restart { -brand-short-name } now
 cancel-no-restart-button = Cancel
 restart-later = Restart Later
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension.
@@ -166,6 +158,10 @@ extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> controls 
 # This string is shown to notify the user that their DNS over HTTPS settings
 # are being controlled by an extension.
 extension-controlling-doh-noicon = <strong>{ $name }</strong> controls your DNS over HTTPS settings.
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> controls this setting.
 
 ## Preferences UI Search Results
 
