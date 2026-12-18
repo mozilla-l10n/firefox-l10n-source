@@ -9718,7 +9718,11 @@
     "toolbox-local-mode-notice-add-to-settings-button",
     "toolbox-local-mode-notice-try-it-button",
     "toolbox-local-mode-notice-navigate-to-existing-mapping",
-    "toolbox-local-mode-notice-always-hide"
+    "toolbox-local-mode-notice-always-hide",
+    "toolbox-onboarding-page-title",
+    "toolbox-onboarding-page-message",
+    "toolbox-onboarding-page-checkbox-label",
+    "toolbox-onboarding-page-accept-button"
   ],
   "devtools/client/toolbox.properties": [
     "toolbox.titleTemplate1",
