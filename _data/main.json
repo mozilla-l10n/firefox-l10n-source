@@ -8335,7 +8335,8 @@
     "debugger-source-tree-ignore-in-directory",
     "debugger-source-tree-unignore-in-directory",
     "debugger-source-tree-ignore-outside-directory",
-    "debugger-source-tree-unignore-outside-directory"
+    "debugger-source-tree-unignore-outside-directory",
+    "debugger-source-footer-readonly-icon"
   ],
   "devtools/client/debugger.properties": [
     "collapseSources",
@@ -10542,19 +10543,6 @@
     "XMLParsingError",
     "Expected"
   ],
-  "dom/chrome/layout/xul.properties": [
-    "PINotInProlog2"
-  ],
-  "dom/chrome/mathml/mathml.properties": [
-    "InvalidChild",
-    "ChildCountIncorrect",
-    "DuplicateMprescripts",
-    "NoBase",
-    "SubSupMismatch",
-    "AttributeParsingError",
-    "AttributeParsingErrorNoTag",
-    "LengthParsingError"
-  ],
   "dom/chrome/nsWebBrowserPersist.properties": [
     "readError",
     "writeError",
@@ -10678,9 +10666,6 @@
     "ConnectionAllowlistReportOnlyBlocked",
     "ConnectionAllowlistRedirectBlocked",
     "ConnectionAllowlistReportOnlyRedirectBlocked"
-  ],
-  "dom/chrome/svg/svg.properties": [
-    "AttributeParseWarning"
   ],
   "dom/dom/XMLPrettyPrint.ftl": [
     "xml-nostylesheet",
@@ -10925,6 +10910,8 @@
     "dom-performance-observer-no-valid-entry-types",
     "dom-svg-reference-loop",
     "dom-svg-reference-chain-length-exceeded",
+    "dom-svg-attribute-parse-warning",
+    "dom-xul-processing-instruction-not-in-prolog",
     "dom-connection-failure",
     "dom-connection-interrupted",
     "dom-fullscreen-denied-disabled",
@@ -11169,7 +11156,15 @@
     "css-media-query-min-max-without-value",
     "css-media-query-invalid-feature-value",
     "css-border-radius-too-large-dashed",
-    "css-border-radius-too-large-dotted"
+    "css-border-radius-too-large-dotted",
+    "mathml-invalid-child",
+    "mathml-incorrect-child-count",
+    "mathml-duplicate-mprescripts",
+    "mathml-no-base",
+    "mathml-sub-sup-mismatch",
+    "mathml-attribute-parsing-error",
+    "mathml-attribute-parsing-error-no-tag",
+    "mathml-length-parsing-error"
   ],
   "dom/dom/manifest.ftl": [
     "dom-manifest-id-is-invalid",
