@@ -13,7 +13,7 @@ smart-window-block-description-memories = This will delete your { -smart-window-
 # homepage or sidebar.
 preferences-ai-controls-custom-widgets-group =
     .label = Custom widgets
-    .description = Create widgets to add to your homepage or sidebar. For your privacy, Mozilla can’t access your widgets.
+    .description = Create widgets to add to your homepage or sidebar. For your privacy, { -vendor-short-name } can’t access your widgets.
 # Badge next to the “Custom widgets” heading in the AI controls section of
 # Settings, marking the feature as a Firefox Labs experiment. “LABS” is the
 # uppercase short form of { -firefoxlabs-brand-name }.
