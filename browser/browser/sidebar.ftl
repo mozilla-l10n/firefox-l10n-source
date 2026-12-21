@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI Chatbot
+menu-view-custom-widgets =
+    .label = Custom Widgets
 menu-view-contextual-password-manager =
     .label = Passwords
 menu-view-resource-monitor =
@@ -18,6 +20,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = Resize sidebar
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = Unnamed group
 
 ## Labels for sidebar history panel
 
@@ -254,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AI chatbot
+sidebar-menu-custom-widgets-label =
+    .label = Custom widgets
 sidebar-menu-history-label =
     .label = History
 sidebar-menu-synced-tabs-label =
@@ -337,6 +345,9 @@ sidebar-syncedtabs-title = Tabs from other devices
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = Open tabs
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = Custom widgets
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -355,11 +366,15 @@ sidebar-opentabs-window-header =
     .heading = Window { $winID }
 sidebar-bookmarks-title = Bookmarks
 
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = Share Feedback
+# Opens the support page about custom widgets.
+widget-studio-menu-about = About Custom Widgets
+
 ## Labels for the synced tabs panel
 
-# Label for a tab group from another device that has no name.
-sidebar-syncedtabs-tab-group-unnamed =
-    .label = Unnamed group
 # Context menu item that opens a copy of a tab group from another device in
 # this window, as a new tab group.
 sidebar-syncedtabs-context-duplicate-tab-group =
