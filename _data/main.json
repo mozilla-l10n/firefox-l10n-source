@@ -1516,6 +1516,13 @@
     "identity-description-tls-key-logging-heading",
     "identity-description-tls-key-logging-message",
     "identity-more-info-link-text",
+    "identity-verified-by",
+    "identity-ev-content-owner",
+    "identity-state-and-country",
+    "identity-not-secure-tooltip",
+    "identity-extension-label",
+    "identity-extension-tooltip",
+    "identity-icon-label-brand",
     "browser-window-minimize-button",
     "browser-window-maximize-button",
     "browser-window-restore-down-button",
@@ -3011,6 +3018,7 @@
     "genai-more-actions-copy",
     "genai-more-actions-all-off-notice",
     "genai-more-actions-manage-settings",
+    "genai-more-actions-turn-off",
     "genai-selection-callout-title",
     "genai-selection-callout-text",
     "genai-menu-new-badge",
@@ -6190,7 +6198,6 @@
     "preferences-connection-link-section",
     "preferences-connection-link-button",
     "desktop-folder-name",
-    "downloads-folder-name",
     "preferences-appearance-header",
     "browser-theme-group",
     "browser-theme-manage-link",
@@ -7704,14 +7711,6 @@
     "tabHistory.goForward",
     "zoom-button.label",
     "zoom-button.aria-label",
-    "identity.identified.verifier",
-    "identity.identified.verified_by_you",
-    "identity.identified.state_and_country",
-    "identity.ev.contentOwner2",
-    "identity.notSecure.label",
-    "identity.notSecure.tooltip",
-    "identity.extension.label",
-    "identity.extension.tooltip",
     "geolocation.systemSettingsMessage",
     "geolocation.systemSettingsTitle",
     "troubleshootModeRestartPromptTitle",
@@ -11638,9 +11637,6 @@
     "summaryOnValue",
     "summaryOffValue"
   ],
-  "toolkit/chrome/mozapps/downloads/downloads.properties": [
-    "downloadsFolder"
-  ],
   "toolkit/chrome/mozapps/downloads/unknownContentType.properties": [
     "title",
     "saveDialogTitle",
@@ -13537,7 +13533,8 @@
     "download-ui-confirm-private-browsing-message",
     "download-ui-confirm-private-browsing-button",
     "download-ui-file-executable-security-warning-title",
-    "download-ui-file-executable-security-warning"
+    "download-ui-file-executable-security-warning",
+    "download-ui-downloads-folder-name"
   ],
   "toolkit/toolkit/downloads/downloadUtils.ftl": [
     "download-utils-short-seconds",
