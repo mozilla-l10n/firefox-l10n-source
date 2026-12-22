@@ -1819,8 +1819,6 @@
     "urlbar-addons-shortcut-moved-dismiss",
     "data-reporting-notification-message",
     "data-reporting-notification-button",
-    "private-browsing-indicator-label",
-    "private-browsing-indicator-tooltip",
     "private-browsing-indicator-button",
     "private-browsing-info-panel-title",
     "private-browsing-info-panel-description",
@@ -11688,25 +11686,6 @@
     "check_error-update_url_not_available",
     "check_error-connection_aborted"
   ],
-  "toolkit/chrome/places/places.properties": [
-    "BookmarksMenuFolderTitle",
-    "BookmarksToolbarFolderTitle",
-    "OtherBookmarksFolderTitle",
-    "TagsFolderTitle",
-    "MobileBookmarksFolderTitle",
-    "OrganizerQueryHistory",
-    "OrganizerQueryDownloads",
-    "OrganizerQueryAllBookmarks",
-    "finduri-AgeInDays-is-0",
-    "finduri-AgeInDays-is-1",
-    "finduri-AgeInDays-is",
-    "finduri-AgeInDays-last-is",
-    "finduri-AgeInDays-isgreater",
-    "finduri-AgeInMonths-is-0",
-    "finduri-AgeInMonths-isgreater",
-    "localhost",
-    "backupFileSizeText"
-  ],
   "toolkit/crashreporter/aboutcrashes.ftl": [
     "crash-reports-title",
     "submit-all-button-label",
@@ -15865,6 +15844,22 @@
     "pictureinpicture-font-size-small-radio",
     "pictureinpicture-font-size-medium-radio",
     "pictureinpicture-font-size-large-radio"
+  ],
+  "toolkit/toolkit/places/places.ftl": [
+    "places-bookmarks-menu-folder-title",
+    "places-bookmarks-toolbar-folder-title",
+    "places-other-bookmarks-folder-title",
+    "places-tags-folder-title",
+    "places-mobile-bookmarks-folder-title",
+    "places-organizer-query-history",
+    "places-organizer-query-downloads",
+    "places-organizer-query-all-bookmarks",
+    "places-history-age-today",
+    "places-history-age-yesterday",
+    "places-history-age-last-days",
+    "places-history-age-this-month",
+    "places-history-age-older-than-months",
+    "places-history-local-files"
   ],
   "toolkit/toolkit/preferences/preferences.ftl": [
     "set-password-not-set",
